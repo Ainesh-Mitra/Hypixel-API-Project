@@ -1,0 +1,76 @@
+*, body {
+    font-family: "Press Start 2P", sans-serif;
+    margin: 0;
+}
+
+#stats {
+    background-color: #324248;
+    height: 80vh;
+    flex: 1;
+}
+
+#skins {
+    background-color: rgba(15, 94, 15);
+    height: 80vh;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#statsTitle {
+    color: white;
+    margin: 10px 10px;
+    font-size: 20px;
+}
+
+.output {
+    display: flex;
+}
+
+#searchbox {
+    height: 20vh;
+    background-color: rgb(11, 91, 91);
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+#gamemode{
+    margin: 15px;
+}
+
+input {
+    margin-top: 40px;
+    width: 45%;
+    height: 15%;
+    text-align: center;
+}
+
+p {
+    color: white;
+    margin: 10px 10px;
+    font-size: 20px;
+}
+
+.gamemode {
+    background-color: black;
+    color: white;
+    padding: 13px 60px;
+    border: none;
+    transition: all 0.3s;
+}
+
+.gamemode:hover {
+    background-color: rgb(31, 52, 76);
+    font-size: 15px;
+    transition: background-color 0.3s, font-size 0.3s;
+}
+
+.gamemode:active {
+    font-size: 13px;
+}
+
+#skin {
+    width: 30%;
+}
